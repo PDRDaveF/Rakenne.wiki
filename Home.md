@@ -1,4 +1,6 @@
-# What is it?
+# Rakenne - Centralised Configuration for netcore
+
+## What is it?
 
 Rakenne is a library for centralising configuration in a data source, currently supporting Mongo and Azure's CosmosDB SQL API.
 

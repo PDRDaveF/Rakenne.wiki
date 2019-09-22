@@ -4,7 +4,7 @@ Currently you need to clone the repo and reference the projects, however it is p
 
 # How do I add it to my project?
 
-In program.cs you use the ConfigureAppConfiguration extension and Rakenne's AddDataSource<T> where T is the implementation you wish to use. The below example is adding the CosmosDB SQL implementation.
+In program.cs you use the ConfigureAppConfiguration extension and Rakenne's `AddDataSource<T>` where T is the implementation you wish to use. The below example is adding the CosmosDB SQL implementation.
 
 `public static IWebHostBuilder CreateWebHostBuilder(string[] args) =>
     WebHost.CreateDefaultBuilder(args)

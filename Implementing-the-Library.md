@@ -17,6 +17,5 @@ You then need to bind your values in the same you would with any other configura
 {
     services.AddOptions<MyApiSettings>();
     services.Configure<MyApiSettings>(Configuration.GetSection("root:parent:child"));
-
     services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_2);
 }`

@@ -19,3 +19,7 @@ You then need to bind your values in the same you would with any other configura
     services.Configure<MyApiSettings>(Configuration.GetSection("root:parent:child"));
     services.AddMvc().SetCompatibilityVersion(CompatibilityVersion.Version_2_2);
 }`
+
+# How do I get the values?
+
+If not using a implementation that refreshes on an update to the settings, you just need to inject IOptions<YourClass> into the relevant constructors, if you are using refreshed settings then it's IOptionsSnapshot<YourClass> you need to inject.
